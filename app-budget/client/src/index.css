@@ -1,0 +1,121 @@
+@import "@databricks/appkit-ui/styles.css";
+
+/*
+ * Identidade visual DEX | Datasource Expert
+ * Tema Light "DEX White" (padrão) e tema Dark "DEX Navy" (.dark).
+ * Cores conforme .sdd/spec/001-controle-orcamentario.md §5.
+ */
+
+@theme inline {
+  --font-heading: "Ciutadella", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "TT Firs Neue", "Segoe UI", system-ui, sans-serif;
+  --color-status-normal: var(--status-normal);
+  --color-status-attention: var(--status-attention);
+  --color-status-critical: var(--status-critical);
+  --color-status-overrun: var(--status-overrun);
+  --color-brand-red: var(--brand-red);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  --background: #ffffff;
+  --foreground: #051a35;
+  --card: #f4f5f8;
+  --card-foreground: #051a35;
+  --popover: #ffffff;
+  --popover-foreground: #051a35;
+  --primary: #0d4a8b;
+  --primary-foreground: #ffffff;
+  --secondary: #e8eaf0;
+  --secondary-foreground: #051a35;
+  --muted: #eef0f4;
+  --muted-foreground: #6b7080;
+  --accent: #e3edf8;
+  --accent-foreground: #0d4a8b;
+  --destructive: #ed1c24;
+  --destructive-foreground: #ffffff;
+  --success: #1e9e6a;
+  --success-foreground: #ffffff;
+  --warning: #ef9f27;
+  --warning-foreground: #051a35;
+  --border: #e8eaf0;
+  --input: #e8eaf0;
+  --ring: #0d4a8b;
+  --chart-1: #0d4a8b;
+  --chart-2: #4a90d9;
+  --chart-3: #1e9e6a;
+  --chart-4: #ef9f27;
+  --chart-5: #ed1c24;
+  --sidebar: #f4f5f8;
+  --sidebar-foreground: #051a35;
+  --sidebar-primary: #0d4a8b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e3edf8;
+  --sidebar-accent-foreground: #0d4a8b;
+  --sidebar-border: #e8eaf0;
+  --sidebar-ring: #0d4a8b;
+
+  /* Cores semânticas de consumo orçamentário (spec §5) */
+  --status-normal: #1e9e6a;
+  --status-attention: #ef9f27;
+  --status-critical: #e05b2b;
+  --status-overrun: #ed1c24;
+  --brand-red: #ed1c24;
+
+  color-scheme: light;
+}
+
+.dark {
+  --background: #051a35;
+  --foreground: #ffffff;
+  --card: #08305a;
+  --card-foreground: #ffffff;
+  --popover: #08305a;
+  --popover-foreground: #ffffff;
+  --primary: #4a90d9;
+  --primary-foreground: #051a35;
+  --secondary: #0a3a6b;
+  --secondary-foreground: #ffffff;
+  --muted: #0a3a6b;
+  --muted-foreground: #b8bcc8;
+  --accent: #0d4a8b;
+  --accent-foreground: #ffffff;
+  --destructive: #ed1c24;
+  --destructive-foreground: #ffffff;
+  --success: #2bb37e;
+  --success-foreground: #051a35;
+  --warning: #f2ac45;
+  --warning-foreground: #051a35;
+  --border: rgba(13, 74, 139, 0.45);
+  --input: rgba(13, 74, 139, 0.55);
+  --ring: #4a90d9;
+  --chart-1: #4a90d9;
+  --chart-2: #7fb3e8;
+  --chart-3: #2bb37e;
+  --chart-4: #f2ac45;
+  --chart-5: #ed1c24;
+  --sidebar: #08305a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #4a90d9;
+  --sidebar-primary-foreground: #051a35;
+  --sidebar-accent: #0d4a8b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(13, 74, 139, 0.45);
+  --sidebar-ring: #4a90d9;
+
+  --status-normal: #2bb37e;
+  --status-attention: #f2ac45;
+  --status-critical: #e8744a;
+  --status-overrun: #ed1c24;
+
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+}
